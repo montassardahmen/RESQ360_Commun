@@ -21,8 +21,10 @@ qt_add_executable(RESQ360
     src/core/database/DatabaseManager.h
     src/core/database/DatabaseManager.cpp
 
-    # Repositories
+    # Repositories communs
     src/core/repositories/BaseRepository.h
+    src/core/repositories/UserRepository.h
+    src/core/repositories/UserRepository.cpp
 
     # Security
     src/core/security/Session.h
