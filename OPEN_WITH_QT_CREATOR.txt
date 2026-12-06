@@ -1,0 +1,1 @@
+Ouvrir CMakeLists.txt dans Qt Creator (File > Open File or Project), choisir un kit Qt 6 + C++17, puis configurer QOCI et les variables Oracle XE comme décrit dans README.md.
