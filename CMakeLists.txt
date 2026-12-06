@@ -1,3 +1,4 @@
+
 cmake_minimum_required(VERSION 3.21)
 project(RESQ360 VERSION 1.0 LANGUAGES CXX)
 
@@ -11,13 +12,31 @@ find_package(Qt6 REQUIRED COMPONENTS Widgets Sql)
 
 qt_add_executable(RESQ360
     src/main.cpp
-    src/app/MainWindow.h src/app/MainWindow.cpp
-    src/core/database/DatabaseManager.h src/core/database/DatabaseManager.cpp
-    src/core/security/Session.h src/core/security/Session.cpp
-    src/modules/ModulePage.h src/modules/ModulePage.cpp
+
+    # Application
+    src/app/MainWindow.h
+    src/app/MainWindow.cpp
+
+    # Database
+    src/core/database/DatabaseManager.h
+    src/core/database/DatabaseManager.cpp
+
+    # Repositories
+    src/core/repositories/BaseRepository.h
+
+    # Security
+    src/core/security/Session.h
+    src/core/security/Session.cpp
+
+    # Modules
+    src/modules/ModulePage.h
+    src/modules/ModulePage.cpp
 )
 
-target_link_libraries(RESQ360 PRIVATE Qt6::Widgets Qt6::Sql)
+target_link_libraries(RESQ360 PRIVATE
+    Qt6::Widgets
+    Qt6::Sql
+)
 
 # Le pilote QOCI doit être disponible dans l'installation Qt utilisée.
 # Voir README.md pour la configuration Oracle XE / Oracle Instant Client.
