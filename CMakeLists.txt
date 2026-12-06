@@ -25,6 +25,8 @@ qt_add_executable(RESQ360
     src/core/repositories/BaseRepository.h
     src/core/repositories/UserRepository.h
     src/core/repositories/UserRepository.cpp
+    src/core/repositories/RoleRepository.h
+    src/core/repositories/RoleRepository.cpp
 
     # Security
     src/core/security/Session.h
